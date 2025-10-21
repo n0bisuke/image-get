@@ -1,0 +1,21 @@
+{
+  "name": "gyazo-latest-image",
+  "version": "1.0.0",
+  "description": "Gyazo APIを使用して最新の画像を取得して表示するスキル",
+  "main": "scripts/fetch_latest.js",
+  "scripts": {
+    "start": "node --env-file=.env scripts/fetch_latest.js",
+    "fetch": "node --env-file=.env scripts/fetch_latest.js"
+  },
+  "keywords": [
+    "gyazo",
+    "image",
+    "api",
+    "screenshot"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
