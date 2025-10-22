@@ -13,6 +13,7 @@ license: Complete terms in LICENSE.txt
 - Gyazo APIで画像一覧を取得
 - 最新の画像URLを取得
 - 画像情報を表示
+- 最新の画像を自動的にダウンロードして保存
 
 ## 使用方法
 
