@@ -5,7 +5,8 @@
   "main": "scripts/fetch_latest.js",
   "scripts": {
     "start": "node --env-file=.env scripts/fetch_latest.js",
-    "fetch": "node --env-file=.env scripts/fetch_latest.js"
+    "fetch": "node --env-file=.env scripts/fetch_latest.js",
+    "test:webhook": "node scripts/test_teams_webhook.js"
   },
   "keywords": [
     "gyazo",
